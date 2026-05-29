@@ -1,0 +1,10 @@
+You: password
+Bot: igtd, Avoid reusing passwords across multiple websites or apps.
+You: tell me more
+Bot: igtd, Using strong and unique passwords is one of the best ways to secure your accounts.
+You: phishing
+Bot: igtd, Never share passwords or banking details through suspicious emails.
+You: scams
+Bot: igtd, Never share OTP codes or sensitive information with strangers.
+You: im worried
+Bot: I understand your concern. Cybersecurity threats can feel overwhelming, but staying informed helps you stay protected. Try asking me about cybersecurity topics.
